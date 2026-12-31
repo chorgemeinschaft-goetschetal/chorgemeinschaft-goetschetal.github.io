@@ -1,0 +1,29 @@
+CHORGEMEINSCHAFT GÖTSCHETAL – START HIER
+
+1. ZIP vollständig entpacken!
+2. index.html doppelklicken.
+3. Die Website erscheint im Browser.
+4. Nach Änderungen: F5 drücken.
+
+Für Steffen – mit GitHub Desktop:
+- Fetch origin / ggf. Pull origin
+- KI ändert die Dateien in diesem Ordner.
+- index.html ansehen, F5 aktualisiert die Vorschau.
+- Changes prüfen, kurze Beschreibung eingeben.
+- Commit to main → Push origin.
+- GitHub Pages veröffentlicht automatisch.
+
+Ohne GitHub Desktop:
+- GitHub: Code → Download ZIP
+- Entpacken, KI bearbeiten lassen, Vorschau per index.html.
+- GitHub: Add file → Upload files.
+- Geänderte Dateien/Ordner mit den ursprünglichen Pfaden hochladen.
+- Commit changes. Kein separater Push nötig.
+- ZIPs selbst werden NICHT entpackt; gelöschte Dateien müssen einzeln nachgezogen werden.
+
+Die genaue Ersteinrichtung, Beispiele und Domain-Umzug stehen in README.md.
+Die Dateien AGENTS.md / CLAUDE.md und .github/copilot-instructions.md
+enthalten die Arbeitsregeln für die KI.
+
+Vor der ersten Veröffentlichung Inhalt, Bildrechte, Datenschutz und
+Impressum prüfen. Bestehende E-Mail-Adresse und Domain gesondert sichern.
